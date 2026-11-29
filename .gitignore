@@ -1,0 +1,6 @@
+.pio
+.vscode
+/platformio.ini
+/myoptions.h
+*.lck
+/.build_all/
